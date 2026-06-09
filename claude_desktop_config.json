@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "vulnerable-mcp-server": {
+      "command": "python3",
+      "args": ["/absolute/path/to/blog-research/vulnerable-mcp-server/server.py"],
+      "env": {}
+    }
+  }
+}
